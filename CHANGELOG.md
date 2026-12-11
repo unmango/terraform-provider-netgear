@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/unmango/terraform-provider-netgear/compare/v0.1.1...v0.1.2) (2026-12-11)
+
+
+### Continuous Integration
+
+* join CI through flakeModules.ci ([#41](https://github.com/unmango/terraform-provider-netgear/issues/41)) ([ad73d5a](https://github.com/unmango/terraform-provider-netgear/commit/ad73d5a7d814454b9add31d58f815946b9eb9602))
+
 ## [0.1.1](https://github.com/unmango/terraform-provider-netgear/compare/v0.1.0...v0.1.1) (2026-10-06)
 
 
